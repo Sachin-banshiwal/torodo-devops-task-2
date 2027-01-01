@@ -118,6 +118,7 @@ def make_tarball(version, files):
                     info.uname = ""
                     info.gname = ""
                     info.mtime = 0
+                    info.mode = 0o644
 
                     with open(path, "rb") as f:
                         tar.addfile(info, f)
